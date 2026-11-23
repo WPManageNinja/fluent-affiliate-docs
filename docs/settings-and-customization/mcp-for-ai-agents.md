@@ -25,7 +25,9 @@ Before you turn MCP on, make sure your site has:
 
 To find these settings, go to your WordPress dashboard. From the FluentAffiliate menu, click on **Settings**, and select **MCP for AI Agents** from the left sidebar.
 
-The page shows the status of each requirement, so you can see what is still missing. If WordPress is older than 6.9, the page tells you that the MCP server needs WordPress 6.9 or newer.
+The badge at the top right of the page shows **Disabled** while the feature is off and **Connected** once it is on and an adapter is found. If WordPress is older than 6.9, the page tells you that the MCP server needs WordPress 6.9 or newer.
+
+![Screenshot of the MCP for AI Agents settings page with the Enable MCP for AI Agents switch turned off](/images/settings-and-customization/mcp-for-ai-agents/mcp-disabled.webp)
 
 ## Step 1: Install the MCP Adapter (FluentHub)
 
@@ -42,13 +44,23 @@ Installing a plugin needs the **install plugins** permission. If the one-click i
 
 ## Step 2: Enable MCP for AI Agents
 
-Turn on the **Enable MCP for AI Agents** switch and save. From that moment, AI agents can connect to your site. Turn the switch off at any time to stop all agent access immediately.
+Turn on the **Enable MCP for AI Agents** switch. The setting saves as soon as you flip it, and a **Success** message confirms that MCP is on. From that moment, AI agents can connect to your site. Turn the switch off at any time to stop all agent access immediately.
+
+Once MCP is on, the page shows a **Status** panel:
+
+* **Adapter:** the MCP adapter found on your site, with its version, for example *FluentHub 2.2.1*.
+* **FluentHub sign-in:** whether the one-URL sign-in is **On** or **Off**.
+* **Available Tools:** how many tools agents can use. FluentAffiliate offers 16.
+
+![Screenshot of the Status panel showing the adapter, FluentHub sign-in and the number of available tools](/images/settings-and-customization/mcp-for-ai-agents/mcp-enabled-status.webp)
 
 Only a **site administrator** can turn MCP on or off.
 
 ## Step 3: Connect Your AI App
 
-The settings page gives you two ways to connect. FluentHub sign-in is the easier one.
+The **Connect a client** panel gives you two ways to connect. FluentHub sign-in is the easier one.
+
+![Screenshot of the Connect a client panel with an arrow pointing to the Open profile Application Passwords link](/images/settings-and-customization/mcp-for-ai-agents/mcp-connect-client.webp)
 
 ### Option 1: Connect With One URL (FluentHub)
 
@@ -64,12 +76,29 @@ Use **Manage connections in FluentHub** (or **Open FluentHub**) to review or rem
 
 You can also connect with a WordPress application password.
 
-1. Click **Use an application password instead**.
-2. Click **Open profile → Application Passwords** and create a new application password for your user.
-3. Enter your WordPress username and the application password in the fields on the settings page. They stay in your browser and are not saved.
-4. Copy the ready-made snippet for your app and paste it where your app expects it.
+1. Click **Open profile → Application Passwords**. WordPress opens your profile on the **Application Passwords** section.
+2. Type a name such as `mcp` under **New Application Password Name** and click **Add Application Password**. Copy the password WordPress shows. It is displayed only once.
 
-The page provides snippets for Claude Desktop, Claude Code, Cursor and OpenAI Codex. For any other MCP client that supports HTTP, use the endpoint URL and the **Basic** authorization header.
+![Screenshot of the WordPress profile page with a name typed in the New Application Password Name field](/images/settings-and-customization/mcp-for-ai-agents/wp-application-password-field.webp)
+
+3. Back on the MCP settings page, enter your WordPress username and the application password in the two fields. They stay in your browser and are not saved.
+4. Choose the tab for your app and click **Copy snippet**. Paste it where your app expects it.
+
+![Screenshot of the Claude Code tab with the username and application password filled in and the ready-made command](/images/settings-and-customization/mcp-for-ai-agents/mcp-claude-code-snippet.webp)
+
+The tabs are **Claude Code**, **OpenAI Codex**, **Cursor**, **Other** and **Claude Desktop**. Each one shows a snippet already filled with your site URL and credentials:
+
+* **Claude Code:** a `claude mcp add` command to run in your terminal.
+* **OpenAI Codex:** the values to enter under **Settings → Connect to a custom MCP** with the **Streamable HTTP** transport.
+* **Cursor:** a JSON block to paste into **Cursor → Settings → MCP**. Restart Cursor afterwards.
+* **Claude Desktop:** a JSON block for `claude_desktop_config.json`. It runs through `npx`, so Node.js must be installed. Tick **Local site with a self-signed SSL certificate** if your site is a local site without a trusted certificate.
+* **Other:** the URL and **Basic** authorization header for any MCP client that supports HTTP, plus a `curl` command for a quick test.
+
+![Screenshot of the Cursor tab showing the JSON configuration](/images/settings-and-customization/mcp-for-ai-agents/mcp-cursor-snippet.webp)
+
+![Screenshot of the Claude Desktop tab with the self-signed SSL certificate option](/images/settings-and-customization/mcp-for-ai-agents/mcp-claude-desktop-snippet.webp)
+
+![Screenshot of the OpenAI Codex tab showing the custom MCP values](/images/settings-and-customization/mcp-for-ai-agents/mcp-codex-snippet.webp)
 
 The endpoint of your FluentAffiliate MCP server is:
 
@@ -77,7 +106,7 @@ The endpoint of your FluentAffiliate MCP server is:
 https://your-site.com/wp-json/fluent-affiliate/mcp
 ```
 
-Click **Test connection** to check that the server answers.
+To check that the server answers, use the `curl` command on the **Other** tab, or ask your AI app to list the FluentAffiliate tools.
 
 ::: warning
 Application passwords need **HTTPS**, and a security plugin can switch them off. If they are unavailable on your site, the page says so and you can connect with FluentHub sign-in instead.
