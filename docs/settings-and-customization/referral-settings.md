@@ -64,7 +64,7 @@ This section allows you to configure page assignments, cost exclusions, and rule
 
 * **Exclude Shipping:** Enable this option to exclude shipping costs from the calculation of referral commissions.
 * **Exclude Tax:** Enable this to exclude tax amounts from the calculation of referral commissions.
-* **Disable Self Referral:** Enable this to prevent affiliates from earning commissions on their own purchases.
+* **Disable Self Referral:** Enable this to prevent affiliates from earning commissions on their own purchases. When a self-referral is blocked on a WooCommerce order, FluentAffiliate adds this order note so you can see why no referral was created: `[FluentAffiliate] Self-referral detected. Referral is not recorded.`
 
 #### Affiliate Commission on Subscription Renewal
 
@@ -78,6 +78,14 @@ This feature allows you to reward affiliates for recurring subscription payments
  * **Maximum Renewal Referrals:** Set the maximum number of times an affiliate can earn from a single subscription. Enter 0 for unlimited renewal commissions.
  
  Once activated, you’ll find this feature available in WooCommerce and FluentCart integration settings.
+
+>[!Note]
+>Renewal commissions only work when **both** of these settings are turned on:
+>
+>| Where | Setting | What it controls |
+>| --- | --- | --- |
+>| **Settings → Referral Settings** | **Affiliate Commission on Subscription Renewal** | The main switch, plus the **Renewal Rate** and **Maximum Renewal Referrals** |
+>| **Settings → Integration Settings → FluentCart** (or **WooCommerce**) | **Enable Referrals on Subscription Renewals** | Turns renewals on for that store specifically |
 
 
 ![Subscription Renewal](/images/settings-and-customization/referral/comission-Renewal.webp)

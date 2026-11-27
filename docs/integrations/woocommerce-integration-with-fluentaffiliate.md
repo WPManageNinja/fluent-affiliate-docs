@@ -96,4 +96,8 @@ If you encounter any issues, here are some solutions to common problems:
 
 * **Affiliate Links Not Generating:** Verify that the product URL you are using is correct and the page is publicly accessible.
 
+* **Referral Not Recorded for an Order:** Open the order in **WooCommerce → Orders** and check the order notes. If you see `[FluentAffiliate] Self-referral detected. Referral is not recorded.`, the buyer is the affiliate themselves, and **Disable Self Referral** is on in [Referral Settings](/guide/settings-and-customization/referral-settings). This is expected behavior. Turn that option off if you want affiliates to earn on their own purchases.
+
+* **Renewal Commissions Not Recorded:** Renewal commissions only work when **both** settings are on: **Affiliate Commission on Subscription Renewal** in **Settings → Referral Settings** (the main switch, plus the Renewal Rate and Maximum Renewal Referrals), and **Enable Referrals on Subscription Renewals** in **Settings → Integration Settings → WooCommerce**. The WooCommerce Subscriptions plugin is also required.
+
 * **Conflicting Rates:** If a product-specific rate isn't being applied as expected, review your rules to ensure there isn't an overlap with a category-wide rate that might be taking precedence.
