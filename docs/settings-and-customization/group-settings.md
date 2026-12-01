@@ -44,6 +44,8 @@ Check the box for "**Enable custom renewal commission for this group**" to give 
  * **Renewal Rate:** Set the rate value and type (Percentage or Flat) for renewal referrals.
  * **Max Renewal Count:** Set the maximum number of renewals that earn a commission. Enter `0` for unlimited renewal commissions.
 
+![Custom Renewal Commission](/images/settings-and-customization/group/custom-renewal-commission.webp)
+
 ### Custom Lifetime Commissions for Groups
 
 >[!Note]
