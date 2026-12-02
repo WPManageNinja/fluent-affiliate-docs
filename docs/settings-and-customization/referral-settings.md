@@ -90,6 +90,9 @@ This feature allows you to reward affiliates for recurring subscription payments
 
 ![Subscription Renewal](/images/settings-and-customization/referral/comission-Renewal.webp)
 
+>[!Tip]
+>The **Renewal Rate** here is the default for every affiliate. To give one group a different renewal rate, see [Custom Renewal Commissions for Groups](/guide/settings-and-customization/group-settings#custom-renewal-commissions-for-groups).
+
 ### Lifetime Commissions
 
 The **Lifetime Commissions** feature allows affiliates to continue earning commissions from customers they originally referred. Once a customer is linked to an affiliate, that affiliate will receive commissions on future purchases made by the customer, even if they return and purchase directly without using a referral link.
@@ -104,3 +107,6 @@ The **Lifetime Commissions** feature allows affiliates to continue earning commi
 After configuring all your choices, click the **Save Settings** button at the bottom of the screen to apply your changes.
 
 ![Lifetime Commission](/images/settings-and-customization/referral/lifetime-commission-7.webp)
+
+>[!Tip]
+>The **Lifetime Rate** here is the default for every affiliate. To give one group a different lifetime rate, see [Custom Lifetime Commissions for Groups](/guide/settings-and-customization/group-settings#custom-lifetime-commissions-for-groups).

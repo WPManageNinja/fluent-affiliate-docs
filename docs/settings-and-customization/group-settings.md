@@ -34,6 +34,17 @@ If you want to build a new tier for your partners, follow these quick steps:
 
 ![Group Creation](/images/settings-and-customization/group/create-new-group.webp)
 
+### Before You Set Custom Renewal and Lifetime Commissions
+
+The custom renewal and lifetime options don't show in the group form until you turn on the matching features site-wide. Go to **FluentAffiliate → Settings → Referral Settings** and enable:
+
+ * **Affiliate Commission on Subscription Renewal:** Shows the custom renewal commission option for groups.
+ * **Lifetime Commissions:** Shows the custom lifetime commission option for groups.
+
+Click **Save Settings**, then come back to **Affiliate Groups**. The rates you set there are the site-wide defaults. A group's custom rate replaces them only for affiliates in that group. For details on each setting, see [Referral Settings](/guide/settings-and-customization/referral-settings#affiliate-commission-on-subscription-renewal).
+
+![Enable Renewal and Lifetime Commissions](/images/settings-and-customization/group/enable-renewal-lifetime-commission.webp)
+
 ### Custom Renewal Commissions for Groups
 
 >[!Note]
