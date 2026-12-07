@@ -65,7 +65,10 @@ To the top-right of the table, you'll find icons to help you organize your view:
 
 ![Export Affiliates as CSV](/images/admin-portal/managing-affiliates/export-affiliates-csv.webp)
 
-* **Sort Options:** Sort affiliates by **Affiliate ID**, **Name**, **Total Earnings**, **Unpaid Earnings**, **Referrals**, **Visits**, or **Register Date**. You can also choose between ascending or descending order, then click **Apply** to update. Sorting by **Name** uses the name shown in the list (first and last name, or the display name if none is set), and affiliates without a WordPress user are placed last.
+* **Sort Options:** Sort affiliates by **Affiliate ID**, **Name**, **Total Earnings**, **Unpaid Earnings**, **Referrals**, **Visits**, or **Register Date**. You can also choose between ascending or descending order, then click **Apply** to update. When you sort by **Name**, affiliates are sorted by their first and last name. If an affiliate has no first or last name, their display name is used instead.
+
+> [!NOTE]
+> Every affiliate is connected to a WordPress user. If that user is deleted, the affiliate stays in your list and shows as **Deleted User**. When you sort by **Name**, these affiliates always appear at the bottom of the list.
 
 ![Affiliate Search and Sort Tools](/images/admin-portal/managing-affiliates/search-and-sort-tools.webp)
 
